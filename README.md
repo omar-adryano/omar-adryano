@@ -1,9 +1,27 @@
-# Hi, I'm Omar
+# Omar Ali
 
-I'm a second-year computer science student and full-stack web developer. I build web apps with React, TypeScript, Vite, Express, MongoDB, Firebase, Supabase, and Vercel.
+Full-stack web developer focused on building practical, responsive web applications with clean interfaces and maintainable code.
 
-## Selected projects
+I work primarily with **React, TypeScript, Next.js, Vite, Tailwind CSS, and Node.js**. I enjoy taking projects from interface design through implementation, testing, and deployment.
 
-- **[LUXE-MARKET](https://github.com/omar-adryano/LUXE-MARKET):** An e-commerce project with a React storefront, Express API, MongoDB models, customer/admin flows, catalog, orders, reviews, PayPal checkout, and CJ Dropshipping product/shipping integrations.
-- **[morvv](https://github.com/omar-adryano/morvv):** A bilingual fashion-storefront prototype with cart, wishlist, order, and store-admin workflows persisted in browser `localStorage`.
-- **[P](https://github.com/omar-adryano/P):** A React/TypeScript clothing-storefront prototype with category/product pages and an admin dashboard UI for products, orders, customers, coupons, analytics, and settings.
+## Tech stack
+
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs
+- **Tools & platforms:** Git, GitHub, Vite, Vercel, Supabase
+- **Currently exploring:** Backend engineering and software quality
+
+## Selected work
+
+- **[Morv Portfolio](https://github.com/omar-adryano/prt)** — A motion-led developer portfolio built with Next.js, TypeScript, Tailwind CSS, GSAP, and React Three Fiber.
+- **[Swedy Coffee](https://github.com/omar-adryano/coffe)** — An Arabic RTL coffee storefront built with React, TypeScript, Vite, and Tailwind CSS, including product, cart, and checkout flows.
+- **[Morvv](https://github.com/omar-adryano/morvv)** — A fashion storefront project.
+
+## Find me
+
+- **GitHub:** [@omar-adryano](https://github.com/omar-adryano)
+- **Portfolio:** [morv-prt.vercel.app](https://morv-prt.vercel.app)
+
+---
+
+I value clear architecture, thoughtful UI, and shipping work that solves real problems.
