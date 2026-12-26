@@ -35,14 +35,17 @@
   <img alt="Vercel" src="https://img.shields.io/badge/Vercel-111111?style=flat&logo=vercel&logoColor=white"/>
 </p>
 
-### Selected work
+### Selected projects
 
-| Project | Overview |
-| --- | --- |
-| [MORV Footwear Archive](https://github.com/omar-adryano/morvv) · [Live preview](https://morv-three.vercel.app) | React and TypeScript storefront with product, customer, and store-administration interfaces. |
-| [MORV Workspace](https://github.com/omar-adryano/MORV-APP) | Finance and productivity workspace built with React, Firebase Authentication, and Cloud Firestore. |
-| [PUCCI Men's Fashion](https://github.com/omar-adryano/P) | Men's fashion storefront UI with product categories and a separate store administration interface. |
-| [Portfolio](https://morv-prt.vercel.app) | Personal portfolio presenting selected web development work. |
+<p align="center">
+  <img src="./assets/project-showcase.svg" alt="Selected projects: MORV footwear, RIVO streetwear, and PUCCI menswear" width="100%" />
+</p>
+
+| Project | Focus | Access |
+| --- | --- | --- |
+| [MORV](https://github.com/omar-adryano/morvv) | Footwear storefront and store administration | [Repository](https://github.com/omar-adryano/morvv) · [Live preview](https://morv-three.vercel.app) |
+| **RIVO** | Streetwear storefront experience | Private repository |
+| [PUCCI](https://github.com/omar-adryano/P) | Men's fashion storefront and administration interface | [Repository](https://github.com/omar-adryano/P) |
 
 ### Connect
 
