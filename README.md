@@ -39,10 +39,10 @@
 
 | Project | Overview |
 | --- | --- |
-| [Morv Portfolio](https://morv-prt.vercel.app) | Personal portfolio showcasing selected work and frontend capabilities. |
-| [LUXE-MARKET](https://github.com/omar-adryano/LUXE-MARKET) | E-commerce application repository built around a React frontend and Node.js/Express backend. |
-| [morvv](https://github.com/omar-adryano/morvv) | React and Vite application exploring a modern storefront experience. |
-| [P](https://github.com/omar-adryano/P) | React application repository using TypeScript, Tailwind CSS, and a component-driven frontend. |
+| [MORV Footwear Archive](https://github.com/omar-adryano/morvv) · [Live preview](https://morv-three.vercel.app) | React and TypeScript storefront with product, customer, and store-administration interfaces. |
+| [MORV Workspace](https://github.com/omar-adryano/MORV-APP) | Finance and productivity workspace built with React, Firebase Authentication, and Cloud Firestore. |
+| [PUCCI Men's Fashion](https://github.com/omar-adryano/P) | Men's fashion storefront UI with product categories and a separate store administration interface. |
+| [Portfolio](https://morv-prt.vercel.app) | Personal portfolio presenting selected web development work. |
 
 ### Connect
 
