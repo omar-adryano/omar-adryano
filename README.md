@@ -9,6 +9,8 @@
 <p align="center">
   <a href="https://morv-prt.vercel.app">Portfolio</a>
   &nbsp;·&nbsp;
+  <a href="https://omar-adryano.github.io/omar-adryano/">Live Project Showcase</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/omar-adryano">GitHub</a>
 </p>
 
