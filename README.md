@@ -37,15 +37,11 @@
 
 ### Selected projects
 
-<p align="center">
-  <img src="./assets/project-showcase.svg" alt="Selected projects: MORV footwear, RIVO streetwear, and PUCCI menswear" width="100%" />
-</p>
-
-| Project | Focus | Access |
+| Project | Preview | Details |
 | --- | --- | --- |
-| [MORV](https://github.com/omar-adryano/morvv) | Footwear storefront and store administration | [Repository](https://github.com/omar-adryano/morvv) · [Live preview](https://morv-three.vercel.app) |
-| **RIVO** | Streetwear storefront experience | Private repository |
-| [PUCCI](https://github.com/omar-adryano/P) | Men's fashion storefront and administration interface | [Repository](https://github.com/omar-adryano/P) |
+| **[MORV](https://github.com/omar-adryano/morvv)** | <a href="https://morv-three.vercel.app"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2EU10l7RfZNnpHU0TT4SYthVaNwjW8ILJftJ8wF5eXWTvcm1fVJAWEPO1RXCQFLY_Bbzs9MxQk9bS9ODLyvoqIzXcuY0mrh4jkUX3YUaPqAaz65AUGjhUkNchkpytRvtQwXGjG_bJdxF0h1D1ByGCRKDcZ9_EswWZwH48fZBpvvYKcxIwyDcfxcg0rFPK0Woqt7gwOCk7OuifEIzANwCXJIvKcTDVyds0tG_d-dAo07Xd5XvCpXOz" width="240" alt="MORV footwear product from the storefront" /></a> | Footwear storefront · [Live preview](https://morv-three.vercel.app) |
+| **RIVO** | <a href="https://rivo-rr.vercel.app"><img src="https://rivo-rr.vercel.app/seed-assets/hero.jpg" width="240" alt="RIVO campaign hero from the storefront" /></a> | Streetwear storefront · [Live preview](https://rivo-rr.vercel.app) · Private repository |
+| **[PUCCI](https://github.com/omar-adryano/P)** | <a href="https://github.com/omar-adryano/P"><img src="https://raw.githubusercontent.com/omar-adryano/P/main/src/assets/images/tshirt_1_1780883834483.png" width="240" alt="PUCCI T-shirt product image from the project" /></a> | Men's fashion storefront · [Repository](https://github.com/omar-adryano/P) |
 
 ### Connect
 
