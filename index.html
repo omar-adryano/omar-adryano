@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <meta name="description" content="Selected web projects by Omar Ali — MORV, RIVO and PUCCI.">
+  <title>Selected Projects — Omar Ali</title>
+  <style>
+    :root{color-scheme:light;--bg:#f7f7f5;--surface:#fff;--ink:#17191c;--muted:#73777d;--line:#e5e6e7;--accent:#8b929a}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+    header{padding:68px 0 48px;border-bottom:1px solid var(--line)}
+    .eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:650}
+    h1{font-size:clamp(38px,7vw,72px);line-height:1.02;letter-spacing:-.065em;font-weight:620;margin:18px 0}
+    .intro{max-width:570px;color:var(--muted);font-size:16px;margin:0}
+    .topline{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:54px}
+    .topline a{font-size:13px;color:var(--muted);border-bottom:1px solid #c8cbd0;padding-bottom:3px}
+    main{padding:54px 0 76px}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
+    h2{font-size:13px;letter-spacing:.15em;text-transform:uppercase;font-weight:650;margin:0}
+    .count{font-size:12px;color:var(--muted)}
+    .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+    .project{background:var(--surface);border:1px solid var(--line);border-radius:5px;overflow:hidden;min-width:0}
+    .preview{display:block;position:relative;background:#eceeed;aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--line)}
+    .preview img{width:100%;height:100%;display:block;object-fit:cover;object-position:top center;transition:transform .5s ease}
+    .project:hover .preview img{transform:scale(1.018)}
+    .preview:after{content:"LIVE SITE PREVIEW";position:absolute;left:14px;bottom:12px;background:rgba(255,255,255,.9);padding:5px 8px;font-size:9px;letter-spacing:.14em;color:#45494e}
+    .details{padding:20px 21px 22px}
+    .meta{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--muted);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+    h3{font-size:26px;letter-spacing:-.045em;font-weight:620;margin:11px 0 5px}
+    .description{font-size:13px;color:var(--muted);margin:0 0 21px}
+    .actions{display:flex;gap:18px;align-items:center;font-size:12px;font-weight:600}
+    .actions a{border-bottom:1px solid #aeb3b8;padding-bottom:3px}
+    .actions a:last-child{color:var(--muted);font-weight:500}
+    footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:16px}
+    @media(max-width:700px){header{padding:42px 0 36px}.topline{margin-bottom:40px}.projects{grid-template-columns:1fr}.wrap{width:min(100% - 32px,560px)}main{padding:38px 0 52px}footer{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.preview img{transition:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="topline">
+        <span class="eyebrow">OMAR ALI / PROJECT INDEX</span>
+        <a href="https://github.com/omar-adryano">GITHUB PROFILE ↗</a>
+      </div>
+      <p class="eyebrow">Selected work · 2026</p>
+      <h1>Digital experiences,<br>made with intent.</h1>
+      <p class="intro">A selection of storefronts and web experiences. Explore each live project or open its preview directly.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="section-head"><h2>Selected projects</h2><span class="count">03 / 03</span></div>
+    <section class="projects" aria-label="Selected projects">
+      <article class="project">
+        <a class="preview" href="https://morv-sn.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open MORV live website">
+          <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://morv-sn.vercel.app/" alt="Live website preview of MORV" loading="eager">
+        </a>
+        <div class="details">
+          <div class="meta"><span>01 / E-commerce</span><span>Live</span></div>
+          <h3>MORV</h3>
+          <p class="description">A refined storefront experience with a minimal visual direction.</p>
+          <div class="actions"><a href="https://morv-sn.vercel.app/" target="_blank" rel="noopener noreferrer">Visit live site ↗</a><a href="https://github.com/omar-adryano">GitHub profile ↗</a></div>
+        </div>
+      </article>
+      <article class="project">
+        <a class="preview" href="https://rivo-rr.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open RIVO live website">
+          <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://rivo-rr.vercel.app/" alt="Live website preview of RIVO" loading="lazy">
+        </a>
+        <div class="details">
+          <div class="meta"><span>02 / Streetwear</span><span>Live</span></div>
+          <h3>RIVO</h3>
+          <p class="description">A streetwear storefront built around a bold campaign-led identity.</p>
+          <div class="actions"><a href="https://rivo-rr.vercel.app/" target="_blank" rel="noopener noreferrer">Visit live site ↗</a><a href="https://github.com/omar-adryano">GitHub profile ↗</a></div>
+        </div>
+      </article>
+      <article class="project">
+        <a class="preview" href="https://puccieg.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open PUCCI live website">
+          <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://puccieg.vercel.app/" alt="Live website preview of PUCCI" loading="lazy">
+        </a>
+        <div class="details">
+          <div class="meta"><span>03 / Men's fashion</span><span>Live</span></div>
+          <h3>PUCCI</h3>
+          <p class="description">A men's fashion commerce experience with a clean product-first layout.</p>
+          <div class="actions"><a href="https://puccieg.vercel.app/" target="_blank" rel="noopener noreferrer">Visit live site ↗</a><a href="https://github.com/omar-adryano/P">Project repository ↗</a></div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2026 Omar Ali</span><span>Designed for clarity. Built for the web.</span></footer>
+</body>
+</html>
